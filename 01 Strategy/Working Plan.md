@@ -34,6 +34,6 @@ Partner-name spelling is not confirmed. Dan wrote "Steve Shock". The Mandelbulb 
 
 ## Open
 
-- Share the tracking spreadsheet with `camacho.dan@gmail.com` so the Dan CRM tab can be written there.
+- The existing tracking spreadsheet is shared with `camacho.dan@gmail.com`. The people tracker is the `Contacts_CRM_Dan` tab. Do not create a second spreadsheet.
 - Confirm partner-name spelling.
 - Confirm audit-offer placeholders: pricing, duration, interviews, readout, whether a re-run is included.
